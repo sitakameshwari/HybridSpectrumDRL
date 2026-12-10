@@ -1,3 +1,6 @@
+https://zenodo.org/records/25062384
+https://github.com/sitakameshwari/HybridSpectrumDRL
+
 # HybridSpectrumDRL
 
 HybridSpectrumDRL simulates adaptive spectrum management in cognitive radio networks. It combines a discrete-time simulator with a PyTorch implementation of model-free Double DQN, a two-layer LSTM occupancy predictor, three-step planning, reliability-aware fusion, multi-objective rewards, centralized interference-aware action masking, and online fine-tuning. No external dataset, NS-3, radio hardware, or internet service is needed to generate data or run experiments.
