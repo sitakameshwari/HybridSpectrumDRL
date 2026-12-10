@@ -1,0 +1,5 @@
+miss_detection: 0.10
+false_alarm: 0.10
+sinr_error_db: 2.0
+csi_delay: 2
+observation_delay: 1

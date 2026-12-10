@@ -1,0 +1,12 @@
+train_episodes: 100
+slots: 250
+test_episodes: 10
+seeds: [0,1,2]
+pretrain_slots: 20000
+pretrain_epochs: 5
+warmstart_episodes: 10
+epsilon_episodes: 40
+extended_episodes: 300
+drift_episodes: 30
+drift_episode: 14
+recovery_window: 3

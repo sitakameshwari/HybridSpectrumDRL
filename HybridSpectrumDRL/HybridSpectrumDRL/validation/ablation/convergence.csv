@@ -1,0 +1,10 @@
+method,seed,convergence_episode
+hybrid,0,3.0
+mf_only,0,3.0
+mb_only,0,
+fixed_fusion,0,3.0
+inverted_fusion,0,3.0
+no_safety,0,3.0
+no_pretrain,0,3.0
+no_adapt,0,3.0
+no_per,0,3.0

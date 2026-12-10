@@ -1,0 +1,7 @@
+method,seed,condition,recovery_episodes,censored,post_shift_episodes
+hybrid,0,drift_frozen,3.0,False,4
+hybrid,0,drift_adapt,3.0,False,4
+dqn,0,drift_frozen,,True,4
+dqn,0,drift_adapt,,True,4
+no_adapt,0,drift_frozen,3.0,False,4
+no_adapt,0,drift_adapt,3.0,False,4

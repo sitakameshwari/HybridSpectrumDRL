@@ -1,0 +1,3 @@
+method,seed,condition,recovery_slots,censored,post_shift_slots
+hybrid,0,burst_frozen,,True,20
+hybrid,0,burst_adapt,,True,20

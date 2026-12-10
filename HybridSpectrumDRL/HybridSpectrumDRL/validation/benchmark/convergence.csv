@@ -1,0 +1,11 @@
+method,seed,convergence_episode
+hybrid,0,3.0
+q_learning,0,3.0
+dqn,0,3.0
+ddqn,0,3.0
+a2c,0,3.0
+ppo,0,3.0
+drqn,0,3.0
+predictive_dqn,0,3.0
+dyna,0,3.0
+ppo_lagrangian,0,3.0

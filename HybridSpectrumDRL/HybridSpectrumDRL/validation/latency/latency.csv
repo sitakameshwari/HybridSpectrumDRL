@@ -1,0 +1,2 @@
+method,seed,device,parameters,decision_ms_mean,decision_ms_p95,decision_ms_max,cpu,gpu,deadline_ms,within_deadline
+hybrid,0,cpu,289311,1.2695422500000002,1.3259889,1.330946,x86_64,,10.0,True

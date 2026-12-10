@@ -1,0 +1,6 @@
+method,device,metric,n,mean,sd,ci_lower,ci_upper
+hybrid,cpu,parameters,1,289311.0,,,
+hybrid,cpu,decision_ms_mean,1,1.2695422500000002,,,
+hybrid,cpu,decision_ms_p95,1,1.3259889,,,
+hybrid,cpu,decision_ms_max,1,1.330946,,,
+hybrid,cpu,deadline_ms,1,10.0,,,
