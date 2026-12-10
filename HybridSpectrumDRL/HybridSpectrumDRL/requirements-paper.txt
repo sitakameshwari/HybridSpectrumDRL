@@ -1,4 +1,4 @@
-# Paper-compatible environment (Python 3.10); install appropriate CUDA wheel as needed.
+#  (Python 3.10); install appropriate CUDA wheel as needed.
 torch==2.1.2
 numpy==1.26.4
 pandas==2.1.4
